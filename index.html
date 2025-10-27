@@ -1,0 +1,305 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Java Programs Hub</title>
+<style>
+  /* Base Styles */
+  body {
+    margin: 0;
+    font-family: 'Segoe UI', Tahoma, sans-serif;
+    background: #f4f4f9;
+    color: #333;
+  }
+
+  /* Navbar */
+  header {
+    background: #3e3e3e;
+    color: #fff;
+    padding: 15px 40px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+  header h1 {
+    margin: 0;
+    font-size: 24px;
+    color: #e67e22;
+  }
+  nav a {
+    margin-left: 25px;
+    color: #fff;
+    text-decoration: none;
+    font-weight: 500;
+  }
+  nav a:hover {
+    color: #f5a25d;
+  }
+
+  /* Hero Section */
+  .hero {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    padding: 80px 40px;
+    background: #fff;
+  }
+  .hero-text {
+    flex: 1 1 400px;
+  }
+  .hero-text h2 {
+    font-size: 42px;
+    margin-bottom: 20px;
+    color: #3e3e3e;
+  }
+  .hero-text p {
+    font-size: 18px;
+    color: #555;
+    line-height: 1.6;
+  }
+  .hero-image {
+    flex: 1 1 300px;
+    text-align: center;
+  }
+  .hero-image img {
+    max-width: 100%;
+    height: auto;
+  }
+
+  /* Topics Section */
+  .topics {
+    padding: 80px 40px;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 40px;
+    justify-content: center;
+  }
+  .topic-item {
+    background: #fff;
+    border-radius: 12px;
+    padding: 25px 20px;
+    width: 300px;
+    display: flex;
+    align-items: flex-start;
+    gap: 15px;
+    border-left: 5px solid #e67e22;
+  }
+  .topic-item div {
+    flex: 1;
+  }
+  .topic-item h4 {
+    margin: 0 0 8px 0;
+    font-size: 18px;
+    color: #3e3e3e;
+  }
+  .topic-item p {
+    margin: 0;
+    font-size: 14px;
+    color: #555;
+  }
+
+  /* About Section */
+  .about {
+    padding: 80px 40px;
+    background: #eaeaea;
+    text-align: center;
+  }
+  .about h3 {
+    font-size: 32px;
+    margin-bottom: 20px;
+    color: #e67e22;
+  }
+  .about p {
+    max-width: 800px;
+    margin: 10px auto;
+    font-size: 16px;
+    color: #555;
+    line-height: 1.7;
+  }
+
+  /* Footer */
+  footer {
+    background: #3e3e3e;
+    color: #bbb;
+    text-align: center;
+    padding: 20px;
+  }
+
+  /* Responsive */
+  @media(max-width:768px){
+    .hero {
+      flex-direction: column;
+      text-align: center;
+    }
+    .hero-image {
+      margin-top: 30px;
+    }
+  }
+</style>
+</head>
+<body>
+
+<!-- Navbar -->
+<header>
+  <h1>
+    <img src="https://cdn-icons-png.flaticon.com/512/226/226777.png" alt="Java Icon" width="30" style="vertical-align: middle; margin-right: 10px;">
+    Java Programs Hub
+  </h1>
+  <nav>
+    <a href="#home">Home</a>
+    <a href="#topics">Topics</a>
+    <a href="#about">About</a>
+  </nav>
+</header>
+
+
+<!-- Hero Section -->
+<section class="hero" id="home">
+  <div class="hero-text">
+    <h2>Learn Java with Structure & Clarity</h2>
+    <p>Explore a complete set of Java topics, from fundamentals to advanced concepts. 
+       Designed to help students and professionals master Java efficiently and aesthetically.</p>
+  </div>
+  <div class="hero-image">
+    <img src="https://cdn-icons-png.flaticon.com/512/226/226777.png" alt="Java Illustration" width="250">
+  </div>
+</section>
+<section class="topics" id="topics">
+  <div class="topic-item">
+    <div>
+      <h4><a href="basic.html">Basic Programming Constructs</a></h4>
+      <p>Learn the building blocks of Java programming.</p>
+    </div>
+  </div>
+
+  <div class="topic-item">
+    <div>
+      <h4><a href="1d.html">Single-D Array</a></h4>
+      <p>Linear arrays for efficient data storage.</p>
+    </div>
+  </div>
+
+  <div class="topic-item">
+    <div>
+      <h4><a href="2d.html">2D Array</a></h4>
+      <p>Matrix-style data handling for multi-dimensional arrays.</p>
+    </div>
+  </div>
+
+  <div class="topic-item">
+    <div>
+      <h4><a href="string.html">Strings</a></h4>
+      <p>Manipulate text efficiently in Java.</p>
+    </div>
+  </div>
+
+  <div class="topic-item">
+    <div>
+      <h4><a href="datacon.html">Data Conversion</a></h4>
+      <p>Type casting and parsing between different data types.</p>
+    </div>
+  </div>
+
+  <div class="topic-item">
+    <div>
+      <h4><a href="function.html">Functions</a></h4>
+      <p>Reusable blocks of code for better organization.</p>
+    </div>
+  </div>
+
+  <div class="topic-item">
+    <div>
+      <h4><a href="oop.html">OOPs</a></h4>
+      <p>Learn classes, objects, and core object-oriented concepts.</p>
+    </div>
+  </div>
+
+  <div class="topic-item">
+    <div>
+      <h4><a href="inheritance.html">Inheritance</a></h4>
+      <p>Reusability through class hierarchies.</p>
+    </div>
+  </div>
+
+  <div class="topic-item">
+    <div>
+      <h4><a href="interface.html">Interfaces</a></h4>
+      <p>Implement abstraction and contracts in Java.</p>
+    </div>
+  </div>
+
+  <div class="topic-item">
+    <div>
+      <h4><a href="package.html">Packages</a></h4>
+      <p>Organize your classes and maintain modular code.</p>
+    </div>
+  </div>
+
+  <div class="topic-item">
+    <div>
+      <h4><a href="exception.html">Exception Handling</a></h4>
+      <p>Handle runtime errors gracefully.</p>
+    </div>
+  </div>
+
+  <div class="topic-item">
+    <div>
+      <h4><a href="io.html">Input / Output</a></h4>
+      <p>Read and write data from console and files.</p>
+    </div>
+  </div>
+
+  <div class="topic-item">
+    <div>
+      <h4><a href="jdbc.html">Java Database Connectivity</a></h4>
+      <p>Connect and interact with databases using Java.</p>
+    </div>
+  </div>
+  <div class="topic-item">
+  <div>
+    <h4><a href="applet.html">Applets</a></h4>
+    <p>Learn how to create and display applets, graphics, and animations in Java.</p>
+  </div>
+</div>
+
+<div class="topic-item">
+  <div>
+    <h4><a href="graphical.html">Graphical User Interface(AWT)</a></h4>
+    <p>Build interactive graphical interfaces using AWT and Swing components.</p>
+  </div>
+</div>
+
+<div class="topic-item">
+  <div>
+    <h4><a href="multithreading.html">Multithreading</a></h4>
+    <p>Explore how to create and manage multiple threads for concurrent execution in Java.</p>
+  </div>
+</div>
+
+<div class="topic-item">
+  <div>
+    <h4><a href="delegation.html">Delegation Event Model</a></h4>
+    <p>Learn how Java handles user input events using the delegation event model.</p>
+  </div>
+</div>
+
+</section>
+
+
+<!-- About Section -->
+<section class="about" id="about">
+  <h3>About</h3>
+  <p><strong>Name:</strong> Ritu Kumari</p>
+  <p><strong>Class:</strong> BCA 3rd year</p>
+  <p><strong>Roll No:</strong> 4068/23</p>
+  <p><strong>Email ID:</strong> ritu123@gmail.com</p>
+</section>
+
+<!-- Footer -->
+<footer>
+  © 2025 Java Programs Hub | Professional Java Learning
+</footer>
+
+</body>
+</html>
